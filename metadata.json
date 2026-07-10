@@ -1,0 +1,6 @@
+{
+  "name": "STINFO Portal",
+  "description": "An interactive job and assignment vacancy application portal with administrative controls and real-time database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
